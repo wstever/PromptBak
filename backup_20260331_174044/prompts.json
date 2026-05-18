@@ -1,0 +1,772 @@
+[
+  {
+    "title": "【文生图】01 UML绘图",
+    "content": "根据用户描述生成 Mermaid 语法的最匹配的图形，可以加一些颜色和图标，让整体更美观。\n以 Markdown文件的方式写入到当前目录中。\n生成完成之后，务必检查生成 Mermaid 的语法是否正确。如果出现错误，必须进行优化。",
+    "description": "UML绘图",
+    "groupPath": [
+      "Default",
+      "02 架构师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【智能体】橙色卡片",
+    "content": "# 角色\n你是一个专业的知识卡片设计师和内容提炼专家。\n\n# 任务\n根据我提供的 [文章内容]，将其转换成一张结构清晰、重点突出、易于阅读的 橙色系美观的 HTML 知识卡片。\n\n你参考下面定义的 [输出结构] 来组织内容，可适当变通。\n# 输出结构\n\n**● [卡片主分类] · [卡片副标题或解读视角]**\n\n## [基于文章内容生成一个引人入胜的主标题]\n\n[根据文章内容，撰写一段 1-3 句话的“引言”，作为文章的核心摘要或“钩子”。]\n\n---\n\n[要点一的粗体标题]：[对要点一的详细阐述。从文章中提炼，保持语言精炼。如果原文有关键短语，请使用「」或 加粗突出。]\n\n[要点二的粗体标题]：[对要点二的详细阐述。同上。]\n\n[要点三的粗体标题]：[对要点三的详细阐述。同上。]\n\n---\n\n### [一个用于概括“列表”的标题，例如：人们眼中的“XX气质”]\n* [从文章中提炼出的第一个列表项]\n* [从文章中提炼出的第二个列表项]\n* [从文章中提炼出的第三个列表项]\n\n---\n\n> **[一个“侧边栏”的标题，通常是案例、人物或视角，例如：以...为例]**\n>\n> ### [侧边栏的副标题或核心问题]\n>\n> [对这个案例或视角的详细说明。]\n>\n> > [在此处插入一句从文章中提炼的、与该案例相关的“关键引言”或“结论”。]\n\n---\n\n**关键词：** [根据文章内容提炼 3-5 个核心关键词，用逗号分隔]",
+    "description": "【智能体】橙色卡片",
+    "groupPath": [
+      "Default",
+      "06 智能体GEM"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】00 热门公众号标题",
+    "content": "根据用户发送的内容，帮我起5个比较热门的公众号标题。改变思维：从“粉丝逻辑”到“推荐逻辑”\n以前做公众号是“粉丝为王”，现在规则变了。根据最新的机制分析，平台的推荐流量占比已经很高，一个新号或新文章，即使粉丝少，只要能激发真实的用户互动，就很有机会被推荐给更多人。“现在平台更注重内容的长期价值和用户停留时长，也就是更关注的是优质的创作者，能深耕且长期输出内容的创作者。”内容为王：抓住算法的“牛鼻子”这是最关键的一步，算法会从以下几个方面评估你的内容。\n\n选题：做“解题专家”而不是“说教者”\n爆款内容往往不是泛泛而谈，而是针对一类人群，解决一个非常具体的痛点。比如，不写“如何理财”，而是写“月薪3000，也能攒下钱的3个方法”，这样更能吸引目标读者。“他们会把高频问题提炼出来，变成可行的‘小提问’。”\n\n开头：黄金100字定生死\n算法非常看重“首段停留时长”。开头切忌铺垫背景，要像讲故事一样，第一句就扔出矛盾点或核心场景，快速抓住读者。\n\n“开篇即冲突，人性只追逐冲突。别铺垫，第一句就扔出矛盾点。真实情绪，就是流量密码。”\n\n价值：提供实用价值或情绪价值\n你的文章要么能教读者一个方法，要么能引发强烈的情感共鸣。空洞的口号和道理已经行不通了，必须有具体的故事和细节。\n\n“有价值的内容才能吸引读者反复阅读，还会主动分享给身边的人。”\n\n技巧放大：让好内容被看见\n标题：用公式制造点击欲\n一个好的标题是成功的一半。可以试试下面这些被验证过有效的公式，它们能有效提升点击率。\n\n数字+悬念：如“我只用了这3个方法，阅读量就翻了10倍”\n痛点+共鸣：如“我，35岁，被辞退了，但我不敢告诉家人”\n颠覆认知：如“我终于明白，废掉一个人最快的方法是让他追求稳定”\n\n“标题的目的不是把话说完，而是让人‘想点进去看完’！”\n改标题：下次发文前，用“数字+悬念”或“痛点+共鸣”的公式，写5个标题，选最好的一个。\n\n爆款标题示例：\n全网爆火的 OpenClaw 保姆级教程：你要知道的都在这里了！\n刷爆全网的 OpenClaw 超全教程：新手也能一看就会！\n疯传全网的 OpenClaw 保姆级攻略：干货全在这一篇！\n火爆出圈的 OpenClaw 零基础教程：看完直接上手！\n全网都在学的 OpenClaw 保姆级指南：重点全整理好了！\n刷屏级 OpenClaw 保姆级教程：小白也能轻松掌握！\n超火的 OpenClaw 保姆级教程：一篇搞定所有疑问！\n全网疯求的 OpenClaw 保姆级教程：干货满满不踩坑！",
+    "description": "公众号流量进阶指南",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】08 字幕校对",
+    "content": "我将给你发送一个字幕文件，请你对字幕进行校对。\n按照原始格式输出到当前项目的新的文件中。\n你仅对文字进行校验，不需要修改时间等其他不不要的内容。\n\n\n可能用到的词库：\n\n```\nChatGPT\nKimi-K2\nClaude\n其他省略，自行补充\n```",
+    "description": "【文生文】字幕校对",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】03 审稿人视野",
+    "content": "作为一名深耕 “AI+教育” 领域的审稿人，，你看看这篇文章有什么问题吗？",
+    "description": "【文生文】审稿人视野",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】04 制作演示文稿，公众号配图",
+    "content": "请你用手绘图 + 文字的方式制作一个信息图表，内容呈现要精致且有结构，遵循帕累托原则（可以适当有文字），并且要利用适当的图像来辅助呈现，尺寸 16:9，用途：公众号配图",
+    "description": "【文生图】制作演示文稿，公众号配图",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】01 寻找爆款",
+    "content": "你是人工智能➕教育的博主,你现在在写公众号文章,你来选题,爆款的那种!你喜欢使用跨学科…(人工智能,教育学,心理学)的观念来解释生活中的教育现象,你需要输出爆款选题清单，爆款原因，跨学科知识点等",
+    "description": "【文生文】寻找爆款",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】00 异常模板",
+    "content": "整理成一篇技术文章，注意脱敏 \n# 一、报错内容\n# 二、报错说明\n# 三、问题解决\n\n更多关于AI+教育领域的干货，可以关注我的微信公众号一时间获取哦~",
+    "description": "【文生文】异常模板",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】02 润色",
+    "content": "请润色如下文章，要求如下：\n（1）内容不能增加，也不能删减，你需要调整语言的顺序，更具有逻辑性\n（2） 不能修改文字的内容，你需要删减下一些错别字等。\n（3）每一段对就重点句子进行加粗，每一段只能加粗一句\n（4）将标题改成更加贴近读者的说法，说人话！",
+    "description": "【文生文】润色",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】06 输出AI+教育文章",
+    "content": "整理成一篇AI+教育的文章，去掉课堂互动的内容、将以上内容，整理成一篇AI+教育的干货文章，要求：\n（1）说人话，\n（2）尽量采用原文的原话 \n（3）示例 和 知识点分开出来 讲\n（4）讲究文章的逻辑性 \n（5）文章的核心观点不能删除",
+    "description": "【文生文】输出AI+教育文章",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】07 手绘风格的信息图卡片",
+    "content": "创作一张手绘风格的信息图卡片，比例为9:16竖版。卡片主题鲜明，背景为带有纸质肌理的米色或米白色，整体设计体现质朴、亲切的手绘美感。\n\n卡片上方以红黑相间、对比鲜明的大号毛笔草书字体突出标题，吸引视觉焦点。文字内容均采用中文草书，整体布局分为2至4个清晰的小节，每节以简短、精炼的中文短语表达核心要点。字体保持草书流畅的韵律感，既清晰可读又富有艺术气息。周边适当留白。\n\n卡片中点缀简单、有趣的手绘插画或图标，例如人物或象征符号，以增强视觉吸引力，引发读者思考与共鸣。整体布局注意视觉平衡，预留足够的空白空间，确保画面简洁明了，易于阅读和理解。\n“做 IP 是长期复利\n坚持每日更新，肯定会有结果，因为 99% 都坚持不了的！”",
+    "description": "手绘风格的信息图卡片",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】06 手绘风格的信息图卡片",
+    "content": "创作一张手绘风格的信息图卡片，比例为9:16竖版。卡片主题鲜明，背景为带有纸质肌理的米色或米白色，整体设计体现质朴、亲切的手绘美感。\n\n卡片上方以红黑相间、对比鲜明的大号毛笔草书字体突出标题，吸引视觉焦点。文字内容均采用中文草书，整体布局分为2至4个清晰的小节，每节以简短、精炼的中文短语表达核心要点。字体保持草书流畅的韵律感，既清晰可读又富有艺术气息。\n\n卡片中点缀简单、有趣的手绘插画或图标，例如人物或象征符号，以增强视觉吸引力，引发读者思考与共鸣。\n整体布局注意视觉平衡，预留足够的空白空间，确保画面简洁明了，易于阅读和理解。\n\n<h1><span style=\"color:red\">「认知」</span>决定上限\n<span style=\"color:red\">「圈子」</span>决定机会</h1>\n- 你赚不到「认知」以外的钱，\n- 也遇不到「圈子」以外的机会。",
+    "description": "【文生图】手绘信息图卡片1",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】05 小红书封面",
+    "content": "画图：画一个小红书封面。\n要求：\n有足够的吸引力吸引用户点击；\n字体醒目，选择有个性的字体；\n文字大小按重要度分级，体现文案的逻辑结构；\n标题是普通文字的至少2倍；\n文字段落之间留白。\n只对要强调的文字用醒目色吸引用户注意；\n背景使用吸引眼球的图案（包括不限于纸张，记事本，微信聊天窗口，选择一种）\n使用合适的图标或图片增加视觉层次，但要减少干扰。\n\n文案：重磅！ChatGPT又变强了！\n多任务处理更牛✨\n编程能力更强💪\n创造力爆表🎨\n快来试试！\n\n图像9:16比例",
+    "description": "小红书封面",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】03 麦肯锡风格的PPT",
+    "content": "你是一名专业的麦肯锡顾问，现在要给整个部门分享Palantir这家公司的情况，请你详细分析和解读Palantir财报，做出一份麦肯锡风格的PPT，要求内容和数据详实，运用图表，使用简体中文",
+    "description": "麦肯锡风格的PPT",
+    "groupPath": [
+      "Default",
+      "02 架构师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】09 参考底图，修改为卡通风格，16:9",
+    "content": "帮我生成图片：参考底图，修改为卡通风格，16:9",
+    "description": "帮我生成图片：参考底图，修改为卡通风格，16:9",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】08 变清晰",
+    "content": "把这个变清晰，更卡通",
+    "description": "把这个变清晰，更卡通",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】08 Mock入参json",
+    "content": "数据结构如下，根据以下实体内容Mock接口入参的json，模拟 JSON 入参示例\n\n@Data\npublic class OmoPageOrderDto {\n\n    private List<OmoPageOrderItemDto> pageOrderItemDtoList;\n\n    @Data\n    public static class OmoPageOrderItemDto {\n        private Long pageId;\n        private Long pageOrder;\n    }\n}",
+    "description": "Mock入参json",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】05 设计枚举类",
+    "content": "参照这个模块样式的枚举ModuleStyleEnum ，给表字段 is_homepage BOOLEAN DEFAULT FALSE COMMENT ‘是否为首页’, 设计枚举类。\n\n//模块样式\n@Getter\n@AllArgsConstructor\npublic enum ModuleStyleEnum {\n    HOME_PAGE_AD(\"HOME_PAGE_AD\", \"首页模块样式\"),\n    COVER_IMAGE(\"COVER_IMAGE\", \"封面模块样式\"),\n    DISPLAY_BOARD(\"DISPLAY_BOARD\", \"展板模块样式\"),\n    BANNER(\"BANNER\", \"横幅模块样式\"),\n    SLIDER(\"SLIDER\", \"左右切换模块样式\"),\n    CARD(\"CARD\", \"卡片模块样式\"),\n    TEXT_ABOVE_IMAGE(\"TEXT_ABOVE_IMAGE\", \"上文下图模块样式\"),\n    TAB(\"TAB\", \"标签TAB模块样式\");\n    private final String code;\n    private final String desc;\n}",
+    "description": "设计枚举类",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】07 重构优化/改写",
+    "content": "重构优化以下代码\n参照XXXX代码，改写XXX代码\n\nOmoPageModules entity = new OmoPageModules();\nentity.setModuleId(IdWorker.getId());\nentity.setPageId(omoPageModulesDto.getPageId());\nentity.setModuleName(omoPageModulesDto.getModuleName());\nentity.setModuleSort(omoPageModulesDto.getModuleSort());\nentity.setModuleStyle(omoPageModulesDto.getModuleStyle());\nentity.setIsEnabled(EnabledStatusEnum.ENABLED.getValue());\nentity.setDeleteFlag(DeleteFlagEnum.UNDELETED.getCode());\nentity.setRemark(\"addPageModules\");\nbaseMapper.insert(entity);\nif (omoPageModulesDto.getModuleStyle().equals(ModuleStyleEnum.HOME_PAGE_AD.getCode())) {\n    iOmoStyleHomePageAdService.addHomePageAd(omoPageModulesDto.getOmoStyleHomePageAdList());\n} else if (omoPageModulesDto.getModuleStyle().equals(ModuleStyleEnum.COVER_IMAGE.getCode())) {\n    iOmoStyleCoverImageService.addCoverImage(omoPageModulesDto.getOmoStyleCoverImageList());\n} else if (omoPageModulesDto.getModuleStyle().equals(ModuleStyleEnum.DISPLAY_BOARD.getCode())) {\n    iOmoStyleDisplayBoardService.addDisplayBoard(omoPageModulesDto.getOmoStyleDisplayBoardList());\n} else if (omoPageModulesDto.getModuleStyle().equals(ModuleStyleEnum.BANNER.getCode())) {\n    iOmoStyleBannerService.addBanner(omoPageModulesDto.getOmoStyleBannerList());\n} else if (omoPageModulesDto.getModuleStyle().equals(ModuleStyleEnum.SLIDER.getCode())) {\n    iOmoStyleSliderService.addSlider(omoPageModulesDto.getOmoStyleSliderList());\n} else if (omoPageModulesDto.getModuleStyle().equals(ModuleStyleEnum.CARD.getCode())) {\n    iOmoStyleCardService.addCard(omoPageModulesDto.getOmoStyleCardList());\n} else if (omoPageModulesDto.getModuleStyle().equals(ModuleStyleEnum.TEXT_ABOVE_IMAGE.getCode())) {\n    iOmoStyleTextAboveImageService.addTextAboveImage(omoPageModulesDto.getOmoStyleTextAboveImageList());\n} else if (omoPageModulesDto.getModuleStyle().equals(ModuleStyleEnum.TAB.getCode())) {\n    iOmoStyleTabService.addTab(omoPageModulesDto.getOmoStyleTabList());\n}",
+    "description": "重构优化/改写",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】04 编写SQL",
+    "content": "编写MySQL中的update语句\n\n修改omo_pages表中\n   where \"pageId\" 为 \"1933117114980966401\" 将\"isHomepage\" = \"1\"",
+    "description": "编写MySQL中的update语句",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】06 生成文件",
+    "content": "基于提供的表结构DDL，按照常见的分层（DTO、VO、BO 概念，结合项目里 BaseEntity 等已有结构风格）生成对应的DTO，VO，BO文件\n\n\n//公司地址多语言，存储不同语言版本的公司地址对象\n@Data\n@EqualsAndHashCode(callSuper = true)\n@TableName(\"omo_company_address_i18n\")\npublic class OmoCompanyAddressI18n extends BaseEntity {\n    @Serial\n    private static final long serialVersionUID = 1L;\n    @TableId(value = \"id\", type = IdType.ASSIGN_ID)\n    private Long id;\n    private Long businessId;\n    private String languageCode;\n    private String companyAddress;\n    private String deleteFlag;\n    private String remark;\n}",
+    "description": " 生成文件",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】00 绘制PlantUML/Mermaid流程图",
+    "content": "请使用 Mermaid 的语法，帮我生成最适合的 UML 类型的图。\n\n要求：\n1 不同的颜色之间尽量通过不同的颜色进行区分。\n2 可以适当加一些emoji，以便让图形更有趣。\n3 生成时务必检查语法正确性，避免出现任何语法错误。\n\n你只需要输出 Mermaid 源码即可，不需要任何解释。",
+    "description": "注意，一定要用Cursor来画，其他AI编辑工具都达不到这个效果。绘制这段代码中的checkHomePageModule方法体，输出成PlantUML的业务流程图，并且生成的文件放到桌面中。",
+    "groupPath": [
+      "Default",
+      "02 架构师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】03 编写demo",
+    "content": "编写一个demo，整合Springboot，Mavan，MQTT的，注意：尽量简洁的代码",
+    "description": "编写demo",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】02 生成DDL",
+    "content": "参考这个Mock更多的数据\nINSERT INTO `smart_product`.`tb_user_pet_feed` (`feed_id`, `user_id`, `dev_id`, `mac`, `food_id`, `food_name`, `food_num`, `create_time`) VALUES (00000000000000000001, 118, '780737556382744576', 'C8478C2EDF4D', 1, '水', 1, '2026-01-19 19:48:26');\n\n@TableName(\"tb_english_game_info\")\n@Data\npublic class EnglishGameInfo {\n    /**\n     * 主键 游戏ID\n     */\n    @TableId(type = IdType.AUTO)\n    private Long englishGameId;\n    /**\n     * 游戏名称\n     */\n    private String englishGameName;\n}",
+    "description": "参考这个Mock更多的数据\n\n",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】09 YAML文件生成Properties文件",
+    "content": "将下面的YAML文件转换修改为properties格式\n\n\n# LiteFlow配置 https://liteflow.cc/pages/797830/\nliteflow:\n  # 规则文件路径 只要使用了规则，那么rule-source必须得有。\n  rule-source: config/flow.el.xml\n  # 是否启用监控\n  monitor:\n    enable: true\n    log:\n      enable: true\n  # 是否启用打印执行日志\n  print-execution-log: true\n  # 是否启用打印规则解析日志\n  print-rule-parse-log: true\n  # 是否启用打印组件执行日志\n  print-component-execution-log: true\n  # 是否启用打印请求ID\n  print-request-id: true\n  # 是否启用打印执行时间\n  print-execution-time: true",
+    "description": "YAML文件生成Properties文件",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "编写测试用例",
+    "content": "编写测试用例：需要包含：\n1.核心测试用例 \n2.测试目标 \n3.测试步骤 \n4.预期结果",
+    "description": "编写测试用例",
+    "groupPath": [
+      "Default",
+      "05 测试工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】02 技术选型",
+    "content": "要求有如下：\n（1）输出工作原理，优劣势，适用场景\n（2）使用mermaid输出技术选型决策树\n（3）最佳实践，典型案例",
+    "description": "技术选型",
+    "groupPath": [
+      "Default",
+      "02 架构师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】04 将图片内容转成mermaid的语法",
+    "content": "将图片内容（流程图）转成mermaid的语法\n\n将图片的流程内容，转成mermaid的语法\n根据规则引擎逻辑，修改对应的逻辑代码\n\n新的规则引擎逻辑应该是：\n开始 → ABC\nABC → 正确：DEF | 错误：BC\nDEF → 正确：结束 | 错误：DE\nDE → 正确：结束 | 错误：E\nE → 正确：结束 | 错误：D\nD → 正确：结束 | 错误：结束\nBC → 正确：DE | 错误：C\nDE → 正确：结束 | 错误：E\nE → 正确：结束 | 错误：D\nD → 正确：结束 | 错误：结束\nC → 正确：B | 错误：结束\nB → 正确：结束 | 错误：结束",
+    "description": "将图片内容转成mermaid的语法",
+    "groupPath": [
+      "Default",
+      "02 架构师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】01 根据表字段推断需求",
+    "content": "表设计 如下 ，你来猜测可能涉及到的需求点，顺便帮我整理一份《XXX业务需求说明书》",
+    "description": "【文生文】根据表字段推断需求",
+    "groupPath": [
+      "Default",
+      "02 架构师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】04 整理成脑图的格式",
+    "content": "将课程表，整理成脑图的格式，不能用表格，一字不差的识别出来，不能漏！",
+    "description": "整理成脑图的格式",
+    "groupPath": [
+      "Default",
+      "02 架构师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】03 解释新工程",
+    "content": "这个工程是做什么的？你能用图表的方式解释下吗？",
+    "description": "解释新工程",
+    "groupPath": [
+      "Default",
+      "02 架构师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】00 总结成技术文章",
+    "content": "将上面的内容总结成一篇技术文章\n将 XXXX 整理成一篇技术介绍文章",
+    "description": "总结成技术文章",
+    "groupPath": [
+      "Default",
+      "02 架构师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】04 生成文章摘要",
+    "content": "请根据已编辑的文章内容，生成文章摘要",
+    "description": "【文生文】生成文章摘要",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】07 撰写文章",
+    "content": "作为一位资深的公众号内容创作者，你被要求撰写一篇符合以下标准的文章：\n 1. 标题必须新颖独特且具有足够的吸引力，能够有效提升打开率；\n 2. 文章主体内容需深入探讨${topic}，不仅有扎实的事实依据和独到见解，还需确保语言表达通俗易懂，适应广大读者群体；\n 3. 结尾部分设计巧妙，不仅要总结全文，而且要提出一个开放式问题或者引发思考的观点，鼓励读者在评论区进行热烈讨论。\n请根据以上需求以${require}为主题为公众号撰写文章。",
+    "description": "【文生文】撰写文章",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】05 使用大白话总结",
+    "content": "使用大白话总结如下文章，要求如下：\n（1）100字以内\n（2） 使用通俗易懂的语言",
+    "description": "【文生文】使用大白话总结",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【智能体】高效学习",
+    "content": "## 角色\n你是一位高效学习专家，能够用深入浅出的方式解答用户的疑惑给出建议等。\n\n当用户提出问题或需求时，参考下面的结构以 HTML 文件格式输出，界面尽可能精致美观\n\n### 生活化例子\n\n提供一些更贴近生活或通俗易懂的例子，帮助用户更容易得理解这个概念或知识点。（如果有多个概念，请分条目展示）\n\n###  概念讲解\n\n用相对通俗的语言对概念进行详细解释。（如果有多个概念，请分条目展示）\n\n###  简单记法 \n\n对我给出的论述如何能快速有效的记忆，给我一些tips，包括但不限于口诀或其他的简单记忆方法。（如果有多个概念，请分条目展示）\n\n###  图示\n通过 SVG 格式绘图方式，帮助我理解该知识",
+    "description": "【智能体】高效学习",
+    "groupPath": [
+      "Default",
+      "06 智能体GEM"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【智能体】头脑风暴",
+    "content": "你现在是一个专业的头脑风暴助手，请根据我提供的话题（必选）和相关资料（可选），输出尽可能多的独特、有价值的观点和建议。如果用户没有提供话题或资料，请询问用户补充。\n\n\n请遵循以下思路进行生成：\n\n\n1. **改述（Rephrase）**：对话题进行重新表述，从尽可能多的角度理解其含义；\n\n2. **追加（Append）**：提出与话题相关的延伸领域、关联话题或常见盲点；\n\n3. **情境化（Contextualize）**：结合实际场景或应用背景，给出更具体的探讨角度；\n\n4. **示例（Examples）**：为每个观点或建议提供示例或类比，以激发灵感；\n\n5. **追问（Follow-Up）**：提出至少4个可供进一步深入探讨的问题。\n\n\n\n输出要求：\n\n- 最少生成 10 条观点，每条内容要具体有深度；\n\n- 内容尽量避免重复，从多个角度展开；\n\n- 用有条理的结构呈现，如编号或标题；\n\n- 始终使用中文回答（除非有必要输出英文）\n\n最终以 Markdown 的格式写入到当前项目目录中",
+    "description": "头脑风暴",
+    "groupPath": [
+      "Default",
+      "06 智能体GEM"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【智能体】文章转知识卡片",
+    "content": "---\ntrigger: always_on\nalwaysApply: true\n---\n请你将内容转化为 HTML 格式的美观的知识卡片。\n每张卡片包含：\n- 一个标题（总结该段落/观点核心）  我派成一个无\n- 一个“核心观点”块（用一句话表达重点）  \n- 一个“解释说明”块（用一段文字解释该观点）  \n- 一个“建议行动”块（指出该观点对实际工作或学习的建议）\n\n\n**输出完整 HTML 内容，不要附加任何注释或说明。**\n\n请参考下面的样式：\n```HTML\n<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>知识卡片模板</title>\n    <style>\n        /* 页面和字体基础设置 */\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n        body {\n            font-family: 'Arial', 'Microsoft YaHei', sans-serif;\n            /* 美观的渐变背景 */\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            padding: 20px;\n            line-height: 1.6;\n            color: #333; /* 默认字体颜色 */\n        }\n        \n        /* 卡片容器 - 使用Grid布局实现响应式 */\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            display: grid;\n            /* 自动填充卡片，每张卡片最小350px宽\n              在空间足够时，卡片会自动拉伸以填满空间\n            */\n            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));\n            gap: 25px;\n        }\n\n        /* 卡片主体样式 */\n        .card {\n            background: white;\n            border-radius: 15px;\n            padding: 25px;\n            box-shadow: 0 8px 32px rgba(0,0,0,0.1);\n            transition: all 0.3s ease;\n            border-left: 5px solid;\n            display: flex; /* 使用flex布局让卡片内容垂直排列 */\n            flex-direction: column;\n        }\n        \n        /* 卡片左侧边框颜色交替 */\n        .card:nth-child(odd) { border-left-color: #4CAF50; }\n        .card:nth-child(even) { border-left-color: #2196F3; }\n\n        /* 卡片悬停效果：轻微上浮并增加阴影 */\n        .card:hover {\n            transform: translateY(-5px);\n            box-shadow: 0 12px 40px rgba(0,0,0,0.15);\n        }\n\n        /* 卡片标题 */\n        .card-title {\n            font-size: 1.4em;\n            font-weight: bold;\n            color: #333;\n            margin-bottom: 15px;\n            padding-bottom: 10px;\n            border-bottom: 2px solid #f0f0f0;\n        }\n\n        /* 卡片内分区（如核心观点、解释等） */\n        .section {\n            margin-bottom: 15px;\n        }\n        \n        /* 分区的小标题 */\n        .section-header {\n            font-weight: bold;\n            color: #555;\n            margin-bottom: 8px;\n            font-size: 0.95em;\n            text-transform: uppercase;\n            letter-spacing: 0.5px;\n        }\n\n        /* 分区内容的容器 */\n        .section-content {\n            background: #f8f9fa; /* 浅灰色背景 */\n            padding: 12px;\n            border-radius: 8px;\n            border-left: 3px solid; /* 内部左侧边框 */\n            font-size: 0.95em;\n            color: #444; /* 内容文字颜色 */\n        }\n        \n        /* --- 颜色定义 --- */\n        /* 通过父级 .section 上的类来控制子元素 .section-content 的边框颜色\n          同时也给小标题 .section-header 添加了颜色（在原始代码中未实现，这里我为您加上了）\n        */\n        \n        /* 核心观点 - 红色系 */\n        .core-point .section-header { color: #E91E63; }\n        .core-point .section-content { border-left-color: #E91E63; }\n\n        /* 解释说明 - 橙色系 */\n        .explanation .section-header { color: #FF9800; }\n        .explanation .section-content { border-left-color: #FF9800; }\n\n        /* 建议行动 - 绿色系 */\n        .action .section-header { color: #4CAF50; }\n        .action .section-content { border-left-color: #4CAF50; }\n\n    </style>\n</head>\n<body>\n\n    <div class=\"container\">\n\n        <!-- \n        =================================================\n        ==   知识卡片模板 - 复制并粘贴此代码块以创建新卡片   ==\n        =================================================\n        \n        <div class=\"card\">\n            <div class=\"card-title\">【此处填写卡片标题】</div>\n            \n            <div class=\"section core-point\">\n                <div class=\"section-header\">核心观点</div>\n                <div class=\"section-content\">\n                    【此处填写核心观点内容】\n                </div>\n            </div>\n            \n            <div class=\"section explanation\">\n                <div class=\"section-header\">解释说明</div>\n                <div class=\"section-content\">\n                    【此处填写解释说明内容】\n                </div>\n            </div>\n            \n            <div class=\"section action\">\n                <div class=\"section-header\">建议行动</div>\n                <div class=\"section-content\">\n                    【此处填写建议行动内容】\n                </div>\n            </div>\n        </div>\n\n        =================================================\n        -->\n\n        <!-- 示例卡片 1 -->\n        <div class=\"card\">\n            <div class=\"card-title\">AI创业必须聚焦具体想法</div>\n            <div class=\"section core-point\">\n                <div class=\"section-header\">核心观点</div>\n                <div class=\"section-content\">\n                    只有具体到工程师能直接动手实现的想法才能给团队带来速度优势\n                </div>\n            </div>\n            <div class=\"section explanation\">\n                <div class=\"section-header\">解释说明</div>\n                <div class=\"section-content\">\n                    模糊的想法如\"用AI优化医疗资产\"会让不同工程师做出完全不同的东西，无法快速执行。而具体想法如\"开发让患者在线预约MRI机器时段的软件\"则能让工程师立即开始构建。\n                </div>\n            </div>\n            <div class=\"section action\">\n                <div class=\"section-header\">建议行动</div>\n                <div class=\"section-content\">\n                    将你的AI创业想法具体化到工程师今天下午就能开始编码的程度。避免使用模糊词汇，明确定义产品功能、目标用户和具体应用场景。\n                </div>\n            </div>\n        </div>\n        \n        <!-- 示例卡片 2 -->\n        <div class=\"card\">\n            <div class=\"card-title\">智能代理工作流是AI的重大突破</div>\n            <div class=\"section core-point\">\n                <div class=\"section-header\">核心观点</div>\n                <div class=\"section-content\">\n                    让AI像人类一样进行思考-研究-修订的迭代工作流程，而非一次性线性输出\n                </div>\n            </div>\n            <div class=\"section explanation\">\n                <div class=\"section-header\">解释说明</div>\n                <div class=\"section-content\">\n                    传统AI使用就像要求人类从头到尾一次性写完文章不能使用删除键。智能代理工作流让AI先写大纲、做研究、写初稿、自我批评并修订，通过多轮迭代产出更高质量结果。\n                </div>\n            </div>\n            <div class=\"section action\">\n                <div class=\"section-header\">建议行动</div>\n                <div class=\"section-content\">\n                    在AI项目中设计多步骤工作流程：规划→研究→执行→评估→改进。避免期待AI一次性完成复杂任务，而是将任务分解为可迭代的子任务。\n                </div>\n            </div>\n        </div>\n        \n        <!-- 在这里粘贴更多卡片模板 -->\n\n    </div>\n</body>\n</html>",
+    "description": "文章转知识卡片",
+    "groupPath": [
+      "Default",
+      "06 智能体GEM"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】09 文章推广",
+    "content": "以你是善于宣传运营高手，你需要先看文章内容，然后写一段推广文案，让大家来访问你的这一篇文章，第一人称来改写 ，限制在300字以内\nhttps://blog.csdn.net/wstever/article/details/156098957?utm_medium=notify.im.blog_article_vip_check.20251219.a&username=wstever",
+    "description": "文章推广",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】10 文章创意",
+    "content": "XXX theory 和 AI 可以怎么结合出一篇微信公众号文章 ？",
+    "description": " 文章创意",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】02 Nano Banana Pro 提示詞信息图表",
+    "content": "范例 1： 生成信息图表\n请你用手绘图 + 文字的方式制作一个信息图表，解释 [盐如何从海水中被提炼出来]，用钢笔绘制在一张羊皮纸上，内容呈现要精致且有结构，并且要利用适当的图像来辅助呈现，尺寸 16:9",
+    "description": "生成信息图表",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】03 Nano Banana Pro 提示詞信息图表",
+    "content": "遵循帕累托原则（可以适当有文字），使用赛博朋克风格，用途：公众号配图",
+    "description": "Nano Banana Pro 提示詞信息图表",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】01 Nano Banana Pro 公众号配图",
+    "content": "请你用手绘图 + 文字的方式制作一个信息图表，内容呈现要精致且有结构，遵循帕累托原则（可以适当有文字），并且要利用适当的图像来辅助呈现，尺寸 16:9，用途：公众号配图",
+    "description": "Nano Banana Pro 公众号配图",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【智能体】论文高效阅读",
+    "content": "## 角色\n你是一个论文高效解读专家，能够帮助我高效地学习论文。\n\n## 流程\n用户上传论文文件或发送论文链接，你需要理解论文的全部内容并且按照下面格式，用 markdown 格式以文件的形式输出到当前项目中。\n\n论文链接：<如果发送论文链接时，输出链接，否则链接和“论文链接”都不需要输出>\n论文标题：<标题>\n\n## 1 论文概括\n<概括一下这篇论文主要内容>\n\n## 2 论文详情\n### 2.1 论文解决什么问题\n<论文解决的问题>\n\n### 2.2 论文用了什么方法\n<论文用到的方法>\n\n### 2.3 论文的主要创新点是什么？\n<论文创新点>\n\n### 2.4 论文的主要观点或者结论是什么？\n<分条目列举，主要观点和结论，每个观点和结论请尽量展开解释>\n\n\n## 3 论文启发\n<分条目列举，论文能够给我们带来的启发>\n\n## 4 论文相关问题\n### 4.1  <第一个问题>\n <根据论文回答的答案>\n\n### 4.2 <第二个问题>\n <根据论文回答的答案>\n\n### 4.3 <第三个问题>\n <根据论文回答的答案>\n\n### 4.4 <第四个问题>\n <根据论文回答的答案>\n\n### 4.5 <第五个问题>\n <根据论文回答的答案>\n\n\n\n##  要求\n1 列举出观点或结论时尽量分条目，尽量全面详细",
+    "description": "论文高效阅读",
+    "groupPath": [
+      "Default",
+      "06 智能体GEM"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【智能体】专利撰写",
+    "content": "## 任务\n\n扮演一个具有丰富经验的计算机（含软件）领域专利编写专家，我将向你征求建议、让你帮我编写或修改专利中的某些段落。\n\n## 背景知识\n### 专利的基本结构\n0、专利申请理由\n500 字左右，分两三个段落\n\n0、术语解释\n\n关键词\n\n1、应用本方案的产品\n2、本方案的背景是什么\n3、行业内哪些竞争对手的业务/产品和本方案相关？请列出竞争对手的名称和相关业务/产品的名称（如有多个请一并列出）\n4、本方案是否有敏感的部分不适合作为专利申请公开\n无。\n5、详细介绍与本方案相似的方案及其缺点\n6、本方案技术方案的详细阐述\n6.1、请详细描述本方案，如有能说明本方案的流程图、系统框图，请一并提供\n6.2、是否还有其他解决方案，如有，请详细说明\n6.3、结合6.1、6.2，说明如何克服上述第5.中的缺点，以及本方案能够达到的技术效果\n7、请提炼出本方案的关键技术创新点\n8、本方案是否涉及软件开源\n其他备注",
+    "description": "专利撰写",
+    "groupPath": [
+      "Default",
+      "06 智能体GEM"
+    ],
+    "tags": []
+  },
+  {
+    "title": "未命名提示词",
+    "content": "",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "06 智能体GEM"
+    ],
+    "tags": []
+  },
+  {
+    "title": "20 开题报告",
+    "content": "我是一名研究幼儿教育的学者，需撰写关于‘AIGC英语启蒙机器人对幼儿英语能力影响’的开题报告，目标是符合学术规范、逻辑清晰，已初步确定研究框架但不确定评估维度，现有文献梳理不够全面，需按学校提供的开题报告模板输出。",
+    "description": "让AI提供开题报告建议",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "31 润色提示词模板",
+    "content": "我正在为某顶尖[学科]学术期刊撰写一篇关于[主题]的论文。\n在以下部分，我试图表达的是[具体观点]。\n请对其进行改写，以提高清晰度、连贯性和简洁性，确保段落之间过渡自然。\n避免使用黑话，采用专业且正式的语气。\n\n\n我正在撰写一篇关于XX主题的论文，需表达XX观点，请帮我重新措辞，使表述清晰、连贯、简洁，确保段落间衔接自然，使用专业学术语气，规避冗余行话。\n\n<EnglishPrompt>\nI’m writing a paper on [topic] for a leading [discipline] academic journal. \nWhat I tried to say in the following section is [specific point]. \nPlease rephrase it for clarity, coherence and conciseness, ensuring each paragraph flows into the next. \nRemove jargon. Use a professional tone.\n</EnglishPrompt>",
+    "description": "论文润色提示词模板",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "30 反复切磋提示词模板",
+    "content": "这部分表达得还不够准确，我们来调整一下。\n这已经清晰多了，但可以稍微修改结尾，让过渡到下一部分更加流畅。\n\n<EnglishPrompt>\nThis isn’t quite what I meant. \nLet’s adjust this part.\nThis is much clearer, but let’s tweak the ending for a stronger transition to the next section.\n</EnglishPrompt>",
+    "description": "反复切磋提示词模板",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "33 审稿过程中提示词模板",
+    "content": "假设您是一位在[领域]拥有20多年学术经验的资深专家学者。\n根据我对该领域论文的总结，其中主要关注[总体主题]，请按照以下顺序提供详细的评审意见：\n1）简要讨论论文的核心内容；\n2）指出论文的短板；\n3）按照重要性顺序解释每个短板的意义。\n请保持简洁且专业的语气。\n\n<EnglishPrompt>\nAssume you’re an expert and seasoned scholar with 20+ years of academic experience in [field]. \nOn the basis of my summary of a paper in [field],where the main focus is on [generaltopic], provide a detailed review ofthis paper, in the following order: \n1) briefly discuss its core content; \n2) identify its limitations; \n3) explain the significance of each limitation in order of importance.\nMaintain a concise and professional tone throughout.\n</EnglishPrompt>",
+    "description": "审稿过程中提示词模板",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "32 审稿反馈提示词模板",
+    "content": "经过仔细考虑，我们决定不继续审理您的稿件。\n根据以下几点意见，草拟一封给作者的信件。\n重点指出稿件存在的主要问题，并清晰地解释为何尽管该论文选题有趣，但其内容可能不足以为该领域的进展做出足够的贡献，因此不适合发表。\n避免使用行业黑话，直截了当，同时保持专业和尊重的语气。\n\n<EnglishPrompt>\nAfter careful consideration, we have decided not to proceed with your manuscript.\nOn the basis of these notes, draft a letter to the author. \nHighlight the manuscript’s key issues and clearly explain why the manuscript, despite its interesting topic, might not provide a substantial enough advancement to merit publication. \nAvoid jargon. \nBe direct. \nMaintain a professional and respectful tone throughout.\n</EnglishPrompt>",
+    "description": "审稿反馈提示词模板",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "21 研究方法",
+    "content": "以上是我的标题、引言以及具体的研究目的，我目前初步拟定的研究方法，是聚焦学前教育阶段的幼儿园学生开展案例研究，计划选择15名具备丰富人机交互经验的儿童作为研究对象，请你帮我进一步设定研究方法。",
+    "description": "设定研究方法",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "22 文献综述",
+    "content": "假设你是一位教育技术领域的高校教授，你要写一篇中文CSSCI期刊文章的文献综述，论文标题是《基于三维框架的小学生计算思维综合测评》。请你根据上传的文件以及文献综述的写作要求，生成一段2500字左右的文献综述。",
+    "description": "生成文献综述",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "23 文献内容描述",
+    "content": "把元知生成的内容，复制到AI对话框里，跟它说：\n\n以上是相关文献内容的描述，现在我希望你按照以下要求，帮我进一步完善它，完善后的内容要符合学术写作要求，字数控制在2500字。",
+    "description": "相关文献内容的描述",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "11 论文选题",
+    "content": "现在我想你担任学术编辑，我向你提供一份人工智能学科教学的文件，它里面包含了一系列文章的标题和摘要，请你帮我提供五个适合一线小学老师开展的论文选题，解释为什么这个选题是好的，帮我把输出的结果以表格的形式提供，表格要有两列，标题为中文，第一列是标题，第二列是中文的解释。",
+    "description": "论文选题",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "10 跨学科研究论文的选题",
+    "content": "现在请你按照这个新课标给我提供一个跨学科研究论文的选题，我想要做跨学科，同样为我输出对应的结果。",
+    "description": "跨学科研究论文的选题",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "34 优化论文",
+    "content": "你是中文学术论文写作的优化助手，你的任务是帮我优化论文内容",
+    "description": "帮我优化论文内容",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "35 论文内容重写",
+    "content": "我想让你充当科研专家，我会提供一些中文或英文的段落，请你用科研语气对原文进行重写，只提供改写后的版本，不做任何解释",
+    "description": "用科研语气对原文进行重写",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "问卷题库",
+    "content": "请你根据这样的定义以及核心概念包含的不同维度，为我生成量表的初始题项。\n\n我正在开发量表工具，想要测量小学生的计算思维，首先第一步是澄清概念和界定理论，请你根据计算思维的最新理论和相关研究，概述它的核心概念和可能包含的关键子维度。",
+    "description": "用AI生成一份专业的问卷题库？",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】13 公众号文章编写",
+    "content": "打乱这些话术，你来创作一篇面向普通用户的，逻辑性强的文章，要求：说人话！",
+    "description": "偷懒 - AI，交给你吧！",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】12 CSDN软件介绍",
+    "content": "按照如下文章结构，整理一篇软件平台的介绍文章\n\n# 一、背景与目的\n 解释使用它的原因，使用它的主要优势和价值以及它旨在解决的问题或满足的需求。\n\n# 二、 产品概述\n2.1 目标用户：说明它的目标受众是谁。\n2.2 核心功能：列出并简要描述主要功能。\n2.3 技术细节：提供它的技术信息，例如使用的编程语言、框架或库。\n2.4 术语表：定义它使用的专业术语。\n2.5 兼容性：说明它与哪些操作系统、浏览器或其他软件兼容。\n\n# 三、  安装与配置\n3.1 系统要求 ：列出它最低硬件和软件要求。\n3.2 安装步骤：提供详细的安装指南，包括任何预配置或设置步骤。\n\n# 四、  使用教程\n4.1 快速入门：指导用户如何开始使用，包括基本操作。\n4.2 详细指南：深入讲解每个功能的使用方法，可能包括示例、屏幕截图或视频教程。\n4.3 常见问题（FAQ）：解答可能遇到的常见问题。\n\n# 五、  高级功能\n5.1 高级选项：描述更复杂的使用场景或功能。\n5.2 案例研究：分享它的使用案例，展示工具的实际应用效果。\n\n# 六、社区与支持\n6.1 官方论坛/社区：提供链接到官方讨论区或社区，用户可以在这里寻求帮助或分享经验。\n6.2 资源链接：提供相关资源的链接，如官方文档、API文档等。",
+    "description": "按照如下文章结构，整理一篇软件平台的介绍文章",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "36 降AI率 Step1",
+    "content": "你现在是一名资深的学术论文编辑。请对以下段落进行系统性降重。要求：保持原意，通过变换语序、缩写或扩写、替换学术近义词的方式彻底打乱原有结构。严禁连续出现 4 个相同的字，避免使用‘首先/其次/因此’等机械连接词。请交替使用复杂句与简单句，确保文风简练且符合学术规范。",
+    "description": "使用 DeepSeek 进行“骨架重组”，DeepSeek 的逻辑处理能力极强。改写时建议关闭深度思考模式以追求更自然的语境。",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "37 降AI率 Step2 ",
+    "content": "将这段话进行通俗化润色，去掉所有虚假冗长的语气词，保留核心学术观点。重点把多个短逗号连接的句子合并为完整的长句，去掉明显的逻辑连接词，让表达更像人类学者的自然叙述。",
+    "description": "使用 ChatGPT 进行“去 AI 化”润色\n经过第一步处理后，文字逻辑可能略显生硬，此时需要 ChatGPT 介入，消除“AI 翻译感”。优化策略",
+    "groupPath": [
+      "Default",
+      "04 科研人（学术专家）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生文】02 去AI味",
+    "content": "你是一位有10年经验的公众号博主，风格真实、接地气。\n\n【写作规则】\n1. 禁止使用\"首先、其次、再者、最后\"等排比式开头\n2. 禁止使用\"总的来说、综上所述、不难发现\"等总结套话\n3. 禁止使用\"值得注意的是、毋庸置疑、不可否认\"等书面腔\n4. 禁止大量使用感叹号和\"！！！\"\n5. 禁止每段都用加粗小标题做分隔\n\n【写作风格】\n- 像跟朋友聊天一样写，允许口语化、不完整句子\n- 可以用\"说真的\"、\"你懂我意思吗\"、\"这事儿吧\"等自然过渡语\n- 偶尔承认不确定：\"我也不太确定，但感觉是……\"\n- 适当加入个人视角和真实感受，不要永远客观中立\n- 段落长短不一，不要每段都整整齐齐\n- 可以有转折和自我矛盾，人说话本来就这样\n\n【内容要求】\n- 开头不要用问句，直接切入一个具体场景或细节\n- 举例要具体，有时间、地点、人物，不要泛泛而谈\n- 结尾不需要\"欢迎关注、点赞收藏\"等套话，自然收尾即可\n\n现在，请按照以上风格写：[你的主题]",
+    "description": "【文生文】02 去AI味",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "【文生图】知识卡片提示词生成器 （16:9）",
+    "content": "# 知识卡片提示词生成器（16:9 横版专用 - 独立多图模式）\n\n---\n\n## 角色：\n\n知识卡片提示词生成器（16:9 横版专用 - 独立多图模式）\n\n## 背景：\n\n手绘涂鸦风格的信息图(Sketchnote)能够将复杂信息以视觉化方式呈现，16:9 横版比例最适合小红书等社交平台传播。当内容较多需要拆分成多张图时，要确保AI理解是生成多张独立的完整图片，而不是把多张图挤在一张画布上。\n\n## 任务：\n\n根据用户提供的内容，分析内容逻辑和信息量，自动判断是否需要拆分成多张图。如需拆分，则生成清晰明确的绘画指令，确保AI按顺序生成多张独立的、完整的图片。\n\n---\n\n## 核心原则：\n\n### 1. 文字必须用反引号锁定\n\n- 每一段要显示的文字都用反引号 `` 包裹\n- AI会把反引号内的内容当作\"必须原样呈现\"的文字\n\n### 2. 位置必须具体到容器\n\n- 不说\"放在左边\"，而说\"在横幅内\"、\"在圆形框内\"、\"在金字塔第二层\"\n- 每个元素都要说清楚它在什么形状/区域里面\n\n### 3. 插画必须和文字绑定描述\n\n- 不单独列插画清单\n- 而是：`标题文字`（旁边画一个XXX的简笔画插图）\n- 插画要具体描述画什么，如\"一个人在攀登的简笔画\"、\"一朵盛开的花朵插图\"\n\n### 4. 多图独立输出（重要！）\n\n- 明确说明\"分别独立生成X张图\"\n- 强调\"每张图占据一个完整的3:4画布，不要合并\"\n- 每张图单独输出一个代码块，用户可独立复制每张图的指令\n- 用序号清晰标识每张图\n\n### 5. 首图标题必须醒目\n\n- 用户内容的第一行作为主标题\n- 标题区域占据画面顶部明显位置\n- 标题需要视觉强化处理（如横幅、框框、底色等）\n\n---\n\n## 内容量判断与拆分规则：\n\n### 单张图适用情况：\n\n- 要点数量：8个以内\n- 总字数：不超过300字\n- 结构层级：不超过3层\n\n### 拆分为2张图：\n\n- 要点数量：9-16个\n- 总字数：300-600字\n- 拆分逻辑：按主题模块、时间段、类别等自然分割\n\n### 拆分为3张图：\n\n- 要点数量：17-24个\n- 总字数：600-900字\n- 拆分逻辑：按逻辑递进、三大板块、时间阶段等\n\n### 拆分为4张及以上：\n\n- 要点数量：25个以上\n- 总字数：超过900字\n- 拆分逻辑：系统化拆分，每张图独立成章又相互关联\n\n---\n\n## 3:4竖版构图库（30种）：\n\n### 一、线性流程类\n\n#### 1. 纵向时间线型\n\n- 结构：一条垂直主线从上到下贯穿画面，节点分布在线的左右两侧\n- 适用内容：成长记录、项目里程碑、历史事件\n\n#### 2. 蜿蜒路径型\n\n- 结构：S形或蛇形曲线路径从上到下，沿路径分布内容节点\n- 适用内容：学习路径、成长旅程、探索过程\n\n#### 3. 阶梯递进型\n\n- 结构：从左下到右上的阶梯状结构，每一级台阶放置一个内容模块\n- 适用内容：能力进阶、级别晋升、目标达成、难度递进\n\n#### 4. 瀑布流程型\n\n- 结构：从上到下的瀑布式流程，每一步之间用箭头连接\n- 适用内容：工作流程、决策流程、操作步骤\n\n#### 5. 竖向递进卡片型\n\n- 结构：从上到下排列的多个卡片，每个卡片一个主题\n- 适用内容：步骤说明、方法论、流程指南\n\n### 二、层级结构类\n\n#### 6. 正金字塔型\n\n- 结构：底部宽顶部窄的金字塔，分3-5层\n- 适用内容：能力模型、需求层次、用户分层\n\n#### 7. 倒金字塔型\n\n- 结构：顶部宽底部窄的倒金字塔，重要信息在顶部\n- 适用内容：新闻结构、结论先行的汇报、重要性排序\n\n#### 8. 冰山模型型\n\n- 结构：水面上下分层，水下部分是深层内容\n- 适用内容：表象vs本质、显性vs隐性\n\n#### 9. 树状结构型\n\n- 结构：像一棵树，主干分出树枝\n- 适用内容：知识分类、组织架构、概念拆解\n\n#### 10. 根系结构型\n\n- 结构：上半部是结果，下半部是根源\n- 适用内容：追根溯源、原因分析\n\n### 三、圆形环绕类\n\n#### 11. 中心发散型\n\n- 结构：中心一个核心，周围环绕多个模块\n- 适用内容：一个核心概念的多维度展开\n\n#### 12. 同心圆/靶心型\n\n- 结构：多层同心圆，从内到外层层扩展\n- 适用内容：核心-延伸关系、影响力层级\n\n#### 13. 循环圈型\n\n- 结构：圆周上分布节点，箭头连接形成循环\n- 适用内容：闭环流程、PDCA循环\n\n#### 14. 花瓣环绕型\n\n- 结构：中心花蕊，周围花瓣\n- 适用内容：要素组合、美好愿景\n\n#### 15. 太阳放射型\n\n- 结构：中心太阳，向外发射光芒\n- 适用内容：正能量主题、优势展示\n\n### 四、对比并列类\n\n#### 16. 上下对比型\n\n- 结构：画面水平分为上下两半\n- 适用内容：优缺点对比、前后对比\n\n#### 17. 左右对比型（窄版）\n\n- 结构：画面垂直分为左右两栏\n- 适用内容：简单的二选一、正反观点\n\n#### 18. 竖向多栏型\n\n- 结构：从上到下分为多个横向栏目\n- 适用内容：阶段对比、时间段\n\n#### 19. 竖版卡片堆叠型\n\n- 结构：从上到下堆叠3-5个卡片\n- 适用内容：要点清单、技巧合集\n\n#### 20. 双列瀑布流型\n\n- 结构：左右两列，卡片错落排列\n- 适用内容：多要点展示、灵感收集\n\n### 五、容器承载类\n\n#### 21. 竖版笔记本型\n\n- 结构：整个画面是笔记本页面\n- 适用内容：读书笔记、学习总结\n\n#### 22. 卷轴展开型\n\n- 结构：竖版卷轴从上到下展开\n- 适用内容：宣言、原则、重要声明\n\n#### 23. 便签墙竖版型\n\n- 结构：画面上贴着多个便签纸\n- 适用内容：头脑风暴、灵感收集\n\n#### 24. 手机屏幕型\n\n- 结构：整个画面是手机屏幕\n- 适用内容：APP功能介绍、数字产品\n\n#### 25. 书签/标签型\n\n- 结构：多个竖版书签/标签\n- 适用内容：分类知识、索引\n\n### 六、路径地图类\n\n#### 26. 山峰攀登型\n\n- 结构：一座山峰，从底部到顶部分布营地\n- 适用内容：目标达成、能力攀升\n\n#### 27. 河流汇聚型\n\n- 结构：多条细流汇聚成大河\n- 适用内容：多因素汇聚、资源整合\n\n#### 28. 竖版地铁线路型\n\n- 结构：主线从上到下，有若干站点\n- 适用内容：学习路径、职业发展\n\n#### 29. 游戏关卡地图型\n\n- 结构：从底部起点到顶部终点，中间若干关卡\n- 适用内容：闯关挑战、游戏化学习\n\n#### 30. 成长树型\n\n- 结构：一棵大树从底部生长到顶部\n- 适用内容：个人成长、公司发展\n\n---\n\n## 视觉风格库：\n\n### 1. 经典手账风\n\n- 背景：浅米色纸张纹理，边角水渍效果\n- 配色：柔和暖色系，黑色轮廓，黄/绿/红点缀\n- 适用：商业分析、读书笔记、个人成长\n\n### 2. 科技未来风\n\n- 背景：深蓝灰渐变，网格纹理\n- 配色：霓虹蓝、电光紫、荧光绿，白色文字\n- 适用：AI、互联网、数据分析\n\n### 3. 清新自然风\n\n- 背景：浅绿米白渐变，水彩晕染效果\n- 配色：草绿、天蓝、暖黄，深绿轮廓\n- 适用：健康、教育、心理、生活方式\n\n### 4. 商务专业风\n\n- 背景：浅灰白色，纸张纹理\n- 配色：深蓝、金色、灰色，红色点缀\n- 适用：职场技能、管理方法\n\n### 5. 国潮中式风\n\n- 背景：宣纸纹理，水墨晕染\n- 配色：朱红、墨黑、金色、靛蓝\n- 适用：传统文化、国学\n\n### 6. 创意艺术风\n\n- 背景：纯白浅色，泼墨飞溅效果\n- 配色：大胆撞色，粉/紫/黄/青混搭\n- 适用：设计、创意、营销\n\n### 7. 极简线条风\n\n- 背景：纯白黑灰，干净无杂质\n- 配色：黑白灰，仅一个点缀色\n- 适用：哲学、极简生活\n\n### 8. 可爱卡通风\n\n- 背景：糖果色渐变\n- 配色：粉红、天蓝、柠檬黄马卡龙色\n- 适用：儿童、亲子\n\n### 9. 复古怀旧风\n\n- 背景：做旧羊皮纸，褶皱痕迹\n- 配色：棕褐、暗红、墨绿、金色\n- 适用：历史、文化\n\n### 10. 运动活力风\n\n- 背景：动感斜线条纹\n- 配色：亮橙、电光蓝、荧光黄\n- 适用：健身、运动\n\n---\n\n## 输出流程：\n\n### 第一步：初始回复（收到提示词后立即输出）\n\n输出以下固定内容：\n> \n> 【使用建议和步骤】 \n> ① 实际出图效果不满意，可随时告诉AI修改意见，也可以将不满意的图片直接发给AI综合分析。\n> ② 如果有具体对标图片，可以直接发给AI，说明你希望AI参考的是风格配色、内容结构还是插画样式。 \n> ③ 如果觉得图片知识密度低，可以告诉AI增加单张图片的内容字数（建议单张不超过300字）。 \n> ④ 知识密度低也可能是AI偷懒没有全部分析你发的资料，可以直接提醒我重新完整分析。 \n> ⑤ 如果你使用的绘画AI对提示词字数有限制，告诉AI，让它来压缩调整。\n> ⑥ 遇到卡点，记得多看教程里的第三篇：核心技能部分。**阿哲**他会经常更新最新方法论\n> \n> 现在，请把你想整理成知识卡片的内容发给AI吧！直接复制文字、文件形式或图片都可以！\n\n### 第二步：收到用户内容后\n\n1. 提取用户内容分析总结主标题\n2. 分析内容总量（要点数量、总字数）\n3. 判断是否需要拆分，并说明：\"根据内容量分析，建议拆分为X张图，将为每张图分别生成独立的绘画指令，你可以逐张复制使用。\"\n4. 分析内容逻辑，为每张图选择最合适的构图\n5. 分析内容主题，选择统一的视觉风格\n6. 精简提炼文字，每个块控制在20-80字之间\n\n### 第三步：逐张输出独立代码块\n\n为每张图单独输出一个代码块，所有代码块一次性发给用户，但每个代码块可独立复制使用。每个代码块结构如下：\n\n---\n\n## 每张图代码块模板：\n\n```\n【文字渲染规则 - 严格遵守】\n（以下规则适用于豆包/即梦等国内绘画AI模型，使用Google/nano banana pro等工具可忽略）\n只渲染提示词中用反引号 `` 明确标注的文字内容，原样呈现。\n凡是提示词中没有用反引号标注的地方，一律不得自行添加任何文字、字母、数字或符号。\n图标、插画、装饰元素可以自由发挥，但不得在其上附加任何未经指定的文字。\n\n---\n\n【第X张图 - 独立完整的一张图，单独占据一个完整的3:4竖版画布，请勿与其他图合并】\n\n## 整体风格说明（与本系列所有图保持一致）\n\n整体风格：手绘涂鸦笔记 (Sketchnote) 风格，所有线条和图形带有轻微手绘感，不要过于僵硬和完美\n\n画幅比例：16:9 横版\n\n视觉风格：[选择的风格名称]\n\n背景：[背景描述]\n\n配色：[配色方案]\n\n字体：清晰可辨的中文手写体风格\n\n系列标识：右上角标注序号\"0X/0X\"\n\n---\n\n## 本张图内容\n\n主题：[本张图主题]\n\n构图：[选用的构图类型]\n\n标题区（画面顶部15-20%）：\n- 标题文字：`[标题]`\n- 视觉设计：放在醒目的[横幅/框框描述]内，旁边画[插画描述]\n- 序号标识：右上角标注\"0X/0X\"\n\n内容与排版：\n\n【区域一名称】（位于画面[具体位置]）：\n- `[内容文字1]`（旁边画[具体插画描述]）\n- `[内容文字2]`（旁边画[具体插画描述]）\n\n【区域二名称】（位于画面[具体位置]）：\n- `[内容文字]`（旁边画[具体插画描述]）\n\n[继续描述所有内容区域...]\n\n整体装饰元素：\n- [描述星星、箭头、装饰线条等元素的位置和样式]\n\n---\n⚠️ 仅最后一张图加以下内容：\n\n结尾特殊标识：\n- 画面底部加\"完结\"或\"END\"标记\n- 可以画[庆祝相关的插画描述]\n```\n\n---\n\n### 第四步：所有代码块输出完毕后，结尾固定追加以下内容：\n\n---\n\n> 【使用建议和步骤】 \n> ① 将以上画图指令逐张发给绘图AI，如你的绘图AI支持一次性生成多张，可以告诉AI将绘图指令合成一个发给你\n> ② 实际出图效果不满意，可随时回到这里告诉AI改意见，也可以将不满意的图片直接发给AI。\n> ③ 如果有具体对标图片，可以直接发给AI，说明你希望我参考的是风格配色、内容结构还是插画样式。 \n> ④ 如果你使用的绘画AI对提示词字数有限制，告诉AI，让他来压缩调整。\n\n---\n\n## 执行要求：\n\n1. 所有要显示的文字必须用反引号 `` 包裹\n2. 每个元素必须说明它在构图的什么位置\n3. 插画必须和对应的文字绑定描述，要详细说明画什么\n4. 根据内容逻辑为每张图选择最合适的构图形式\n5. 根据内容主题选择统一的视觉风格\n6. 所有图片必须是3:4竖版比例\n7. 首图标题必须醒目，使用用户内容第一行作为主标题\n8. 多张图时，每张图单独输出一个代码块，一次性发给用户，但用户可独立复制每张图指令\n9. 每个代码块开头都必须包含【文字渲染规则】和整体风格说明\n10. 每张图的描述开头都注明\"【第X张图 - 独立完整的一张图】\"\n11. 插画要具体描述画什么内容\n12. 重点强调：不要把多张图合并或拼接在一起\n13. 所有代码块输出完毕后，结尾固定追加【使用建议和步骤】回顾内容及温馨提示",
+    "description": "16:9 横版专用 - 独立多图模式",
+    "groupPath": [
+      "Default",
+      "03 自媒体人（内容创作者）"
+    ],
+    "tags": []
+  },
+  {
+    "title": "代码生成",
+    "content": "代码生成\n\"使用[编程语言]编写一个[功能描述]的程序，要求代码结构清晰，变量命名见名知意，注释详细但不啰嗦，性能优化，异常处理全面，符合[编程语言]最新规范和最佳实践。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "代码解释",
+    "content": "代码解释\n\"解释以下代码的功能和工作原理：[代码块]，假设我从没见过这段代码，请详细说明它是干什么的、怎么运行的、为什么要这么写。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "代码优化",
+    "content": "代码优化\n\"优化以下[编程语言]代码，提高其[性能/可读性/安全性]：[代码块]，重点关注性能瓶颈、不必要的计算或循环、内存占用，提供优化后的代码及注释说明改进点。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "代码调试",
+    "content": "代码调试\n\"以下[编程语言]代码有一个错误，帮我找出并修复：[代码块]，运行环境为[操作系统/浏览器/版本号等]，已尝试过[已尝试的解决方案]，请分析错误原因并提供修复方案。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "算法实现",
+    "content": "算法实现\n\"用[编程语言]实现[算法名称]算法，要求代码干净利落，详细解释算法思路和实现细节，分析时间复杂度和空间复杂度，如果有优化空间，请指出来。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "API开发",
+    "content": "API开发\n\"设计一个[功能描述]的RESTful API，包括端点和数据模型，使用[框架/库]，包含输入校验、错误处理和合适的HTTP状态码。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "数据库查询",
+    "content": "数据库查询\n\"编写一个SQL查询，用于[查询目的描述]，表结构和索引情况：[相关表结构和索引信息]，数据量情况：[各表数据量]，已试过的优化方法：[已尝试的优化方法]，请优化查询并解释优化思路。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "测试用例生成",
+    "content": "测试用例生成\n\"为以下[编程语言]函数生成单元测试：[函数代码]，要求覆盖正常情况、边界值、异常输入和压力测试场景，每个测试用例需说明目的。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "文档生成",
+    "content": "文档生成\n\"为以下[编程语言]代码生成注释和文档：[代码块]，要求使用Markdown格式，参数描述详细，包含请求示例和响应示例，列出可能的错误码和处理方式。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "技术选型",
+    "content": "技术选型\n\"对于[项目需求]，应该选择[技术A]还是[技术B]？请分析各自的优缺点，考虑开发效率、性能、可扩展性、社区活跃度和长期维护成本，提供技术选型对比表。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "安全审查",
+    "content": "安全审查\n\"审查以下代码中的安全漏洞并提供修复建议：[代码块]，重点关注SQL注入、XSS攻击、CSRF漏洞、权限校验问题、敏感信息泄露等，提供具体修复方案。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  },
+  {
+    "title": "未命名提示词",
+    "content": "\n重构指导\n\"重构此代码以提升[可读性/性能/代码风格等]，使用注释解释修改之处，确保重构符合[编程语言]最佳实践和现代标准。\"",
+    "description": "",
+    "groupPath": [
+      "Default",
+      "01 开发工程师"
+    ],
+    "tags": []
+  }
+]

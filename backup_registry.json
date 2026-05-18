@@ -1,0 +1,122 @@
+[
+  {
+    "id": "backup_20260331_174044",
+    "createTime": 1774950044142,
+    "type": "auto",
+    "path": "E:\\00 Inbox\\PromptBak\\backup_20260331_174044",
+    "formats": [
+      "json"
+    ],
+    "description": "自动备份",
+    "promptCount": 77,
+    "groupCount": 7
+  },
+  {
+    "id": "backup_20260331_174409",
+    "createTime": 1774950249263,
+    "type": "auto",
+    "path": "E:\\00 Inbox\\PromptBak\\backup_20260331_174409",
+    "formats": [
+      "json"
+    ],
+    "description": "自动备份",
+    "promptCount": 78,
+    "groupCount": 7
+  },
+  {
+    "id": "backup_20260331_174735",
+    "createTime": 1774950455746,
+    "type": "auto",
+    "path": "E:\\00 Inbox\\PromptBak\\backup_20260331_174735",
+    "formats": [
+      "json"
+    ],
+    "description": "自动备份",
+    "promptCount": 79,
+    "groupCount": 7
+  },
+  {
+    "id": "backup_20260331_180439",
+    "createTime": 1774951479400,
+    "type": "auto",
+    "path": "E:\\00 Inbox\\PromptBak\\backup_20260331_180439",
+    "formats": [
+      "json"
+    ],
+    "description": "自动备份",
+    "promptCount": 80,
+    "groupCount": 7
+  },
+  {
+    "id": "backup_20260331_180504",
+    "createTime": 1774951504344,
+    "type": "auto",
+    "path": "E:\\00 Inbox\\PromptBak\\backup_20260331_180504",
+    "formats": [
+      "json"
+    ],
+    "description": "自动备份",
+    "promptCount": 81,
+    "groupCount": 7
+  },
+  {
+    "id": "backup_20260331_180533",
+    "createTime": 1774951533714,
+    "type": "auto",
+    "path": "E:\\00 Inbox\\PromptBak\\backup_20260331_180533",
+    "formats": [
+      "json"
+    ],
+    "description": "自动备份",
+    "promptCount": 82,
+    "groupCount": 7
+  },
+  {
+    "id": "backup_20260404_131144",
+    "createTime": 1775279504585,
+    "type": "auto",
+    "path": "E:\\00 Inbox\\PromptBak\\backup_20260404_131144",
+    "formats": [
+      "json"
+    ],
+    "description": "自动备份",
+    "promptCount": 83,
+    "groupCount": 7
+  },
+  {
+    "id": "backup_20260404_145502",
+    "createTime": 1775285702298,
+    "type": "auto",
+    "path": "E:\\00 Inbox\\PromptBak\\backup_20260404_145502",
+    "formats": [
+      "json"
+    ],
+    "description": "自动备份",
+    "promptCount": 84,
+    "groupCount": 7
+  },
+  {
+    "id": "backup_20260404_152103",
+    "createTime": 1775287263772,
+    "type": "auto",
+    "path": "E:\\00 Inbox\\PromptBak\\backup_20260404_152103",
+    "formats": [
+      "json"
+    ],
+    "description": "自动备份",
+    "promptCount": 85,
+    "groupCount": 7
+  },
+  {
+    "id": "backup_20260404_155815",
+    "createTime": 1775289495528,
+    "type": "auto",
+    "path": "E:\\00 Inbox\\PromptBak\\backup_20260404_155815",
+    "formats": [
+      "json"
+    ],
+    "description": "自动备份",
+    "promptCount": 86,
+    "groupCount": 7
+  }
+]
